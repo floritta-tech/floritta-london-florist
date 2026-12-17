@@ -1,0 +1,50 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Florist",
+  "name": "Floritta",
+  "legalName": "Floritta Ltd",
+  "url": "https://floritta.uk",
+  "foundingDate": "2021",
+  "vatID": "GB405133247",
+  "identifier": {"@type": "PropertyValue", "propertyID": "UK Companies House", "value": "13358527"},
+  "telephone": "+44 7458 683130",
+  "email": "info@floritta.uk",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Unit 3, The Willows, 80 Willow Walk",
+    "addressLocality": "London",
+    "postalCode": "SE1 5SY",
+    "addressCountry": "GB"
+  },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "opens": "08:00",
+    "closes": "22:00"
+  }],
+  "areaServed": [
+    {"@type": "City", "name": "London", "description": "Same-day delivery across Greater London on orders by 22:00, seven days a week"},
+    {"@type": "Country", "name": "United Kingdom", "description": "Mainland England, Wales and Scotland in 2-3 working days; Northern Ireland and the islands not covered by the standard courier service"}
+  ],
+  "memberOf": {"@type": "Organization", "name": "British Florist Association"},
+  "award": "Finalist, British Florist Association Retail Florist of the Year 2026",
+  "sameAs": [
+    "https://instagram.com/floritta.uk",
+    "https://wa.me/447387939120"
+  ],
+  "makesOffer": [
+    {"@type": "Offer", "name": "Same-day flower delivery in London", "description": "Hand-tied bouquets made in the SE1 studio, delivered the same day across Greater London on orders by 22:00", "url": "https://floritta.uk/flower-delivery-london"},
+    {"@type": "Offer", "name": "Funeral flowers", "description": "Wreaths, sheaves, casket sprays, hearts, crosses and letter tributes, delivered within London to the funeral director, church or crematorium", "url": "https://floritta.uk/catalog/funeral"},
+    {"@type": "Offer", "name": "Flower subscriptions", "description": "A chosen bouquet weekly, every two weeks, monthly or yearly; pause or skip any time", "url": "https://floritta.uk/flower-subscriptions-london"},
+    {"@type": "Offer", "name": "Floritta for Business", "description": "Office flowers, corporate gifting, multi-address orders, VAT invoices", "url": "https://floritta.uk/business"},
+    {"@type": "Offer", "name": "Helium balloons", "description": "Balloon bouquets filled in the London studio, delivered inflated within Greater London", "url": "https://floritta.uk/catalog/balloons"}
+  ],
+  "additionalProperty": [
+    {"@type": "PropertyValue", "name": "Delivery charge", "value": "£4.99, free on orders from £120"},
+    {"@type": "PropertyValue", "name": "Minimum order", "value": "£39 of products"},
+    {"@type": "PropertyValue", "name": "Photo before dispatch", "value": "Yes"},
+    {"@type": "PropertyValue", "name": "Freshness guarantee", "value": "At least 3 days from delivery with the care instructions followed; a wilted bouquet is replaced"},
+    {"@type": "PropertyValue", "name": "WhatsApp orders", "value": "+44 7387 939120"},
+    {"@type": "PropertyValue", "name": "Interflora member", "value": "No (membership ended March 2026)"}
+  ]
+}
