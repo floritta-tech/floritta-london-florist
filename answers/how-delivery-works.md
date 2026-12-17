@@ -49,3 +49,9 @@ Same-day orders are taken until 10 pm, but for a set time at a venue book ahead 
 ## Can the price be hidden from the recipient, or the order sent anonymously?
 
 **Short answer:** yes. "This is a gift" hides the price; "Send anonymously" leaves your name off the card.
+
+## Do you use floral foam? What about eco-friendly options?
+
+**Short answer:** hand-tied bouquets are made without floral foam – they go straight into water. Some arrangements, for example certain boxes, baskets and funeral tributes, are made in floral foam.
+
+If avoiding foam matters to you, choose a [hand-tied bouquet](https://floritta.uk/catalog/bouquets), or ask on WhatsApp (+44 7387 939120) before ordering which arrangement suits. Every London order is made in our own studio in Southwark, SE1, and delivered by our own team and courier partners rather than sent by post.
