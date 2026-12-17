@@ -25,4 +25,4 @@
 
 Flowers for the bereaved at home are sympathy flowers rather than tributes: a bouquet or a basket, white and soft green as the traditional choice, handed over in person – never left in a porch. They can also be booked for a later date or the first anniversary.
 
-More: https://floritta.uk/catalog/funeral · https://floritta.uk/catalog/flowers-for-sympathy
+More: https://floritta.uk/funeral-flowers-southwark · https://floritta.uk/catalog/funeral · https://floritta.uk/catalog/flowers-for-sympathy
