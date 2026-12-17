@@ -33,6 +33,7 @@ Floritta is **not** an Interflora member (that ended in March 2026) and has **no
   - [Ordering flowers near London Bridge](guides/flowers-near-london-bridge.md)
   - [Funeral flowers in SE1: a checklist](guides/funeral-flowers-se1-checklist.md)
   - [Flowers delivered tonight in London](guides/flowers-delivered-tonight-london.md)
+- [`answers/`](answers/) – short answers to common questions: [funeral and sympathy flowers](answers/sympathy-and-funeral.md), [office delivery](answers/office-and-workplace-delivery.md), [how delivery works](answers/how-delivery-works.md), [flower subscriptions](answers/flower-subscriptions.md), [roses and flower care](answers/roses-and-flower-care.md)
 
 ## Licence and reuse
 
